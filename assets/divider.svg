@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="divider">
+  <defs><linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#39ff88" stop-opacity="0"/><stop offset=".25" stop-color="#39ff88"/><stop offset=".5" stop-color="#2de2ff"/><stop offset=".75" stop-color="#a77bff"/><stop offset="1" stop-color="#a77bff" stop-opacity="0"/></linearGradient></defs>
+  <style>.p{animation:m 4s linear infinite}@keyframes m{from{transform:translateX(-80px)}to{transform:translateX(1200px)}}</style>
+  <rect x="0" y="11.5" width="1200" height="1" fill="url(#d)" opacity=".55"/>
+  <rect x="0" y="10" width="80" height="4" rx="2" fill="#39ff88" opacity=".85" class="p"/>
+  <rect x="592" y="6" width="16" height="12" rx="3" fill="#04060b" stroke="#39ff88" stroke-opacity=".7"/>
+  <rect x="597" y="11" width="6" height="2" fill="#39ff88"/>
+</svg>
