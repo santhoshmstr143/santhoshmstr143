@@ -172,8 +172,8 @@ A Raspberry Pi rig on a two-wheeler: **104 Hz IMU sampling**, a **bidirectional 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=santhoshmstr143&show_icons=true&hide_border=true&bg_color=04060b&title_color=39ff88&icon_color=2de2ff&text_color=a9b6cb&ring_color=39ff88&include_all_commits=true&count_private=true&rank_icon=github" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhoshmstr143&layout=compact&hide_border=true&bg_color=04060b&title_color=39ff88&text_color=a9b6cb&langs_count=8" height="170" alt="Most used languages"/>
+<img src="./profile/stats.svg" height="170" alt="GitHub stats"/>
+<img src="./profile/top-langs.svg" height="170" alt="Most used languages"/>
 
 <img src="https://streak-stats.demolab.com?user=santhoshmstr143&hide_border=true&background=04060b&ring=39FF88&fire=A77BFF&currStreakNum=E6EDF7&sideNums=E6EDF7&currStreakLabel=39FF88&sideLabels=A9B6CB&dates=7D8BA3&stroke=94C5FF22" width="62%" alt="Contribution streak"/>
 

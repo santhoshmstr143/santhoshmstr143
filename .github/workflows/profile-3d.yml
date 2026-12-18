@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    paths-ignore: ["profile/**", "profile-3d-contrib/**"]
 
 permissions:
   contents: write
@@ -29,4 +30,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A profile-3d-contrib
           git diff --cached --quiet || git commit -m "chore: update 3D contribution calendar"
+          git pull --rebase
           git push
